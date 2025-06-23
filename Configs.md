@@ -21,7 +21,7 @@ This is up-to-date as of Version 1.3.0
 - Whether umbrellas have limited durability and break after too much use.
 
 ### Elytra Changes
-The smoke boosting mechanic of umbrellas has been suggested as an alternative to firework rockets in the past.
+Mechanics similar to smoke boosting have long been suggested as a more balanced alternative to firework rockets.
 If you like the idea of elytra smoke boosting, this mod gives you the option to enable it here, and also comes with an option to disable firework rockets.
 
 Both of these config options are disabled by default.
