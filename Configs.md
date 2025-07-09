@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.3.0
+This is up-to-date as of Version 1.3.1
 
 # Configs
 

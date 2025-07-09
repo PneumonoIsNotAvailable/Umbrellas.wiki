@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.3.0
+This is up-to-date as of Version 1.3.1
 
 # Welcome to the Umbrellas Wiki!
 
@@ -24,4 +24,4 @@ Create a copy of the `en_us.json` file [here](https://github.com/PneumonoIsNotAv
 Then simply go through all the English phrases and translate them.
 
 ### Dependencies
-Umbrellas depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t), however this is included in the mod and does not need to be downloaded separately.
+Umbrellas depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).
