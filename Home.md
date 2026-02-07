@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.3.1
+This is up-to-date as of Version 1.4.0
 
 # Welcome to the Umbrellas Wiki!
 
